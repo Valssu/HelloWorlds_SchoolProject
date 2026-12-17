@@ -18,4 +18,8 @@ bld/
 *.user
 *.suo
 *.userosscache
+<<<<<<< HEAD
 *.sln.docstates
+=======
+*.sln.docstates
+>>>>>>> 5f8eb06 (added gitignore)
